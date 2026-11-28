@@ -54,7 +54,7 @@ linux-shell-scripting-project/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/linux-administration-shell-scripting.git
+git clone https://github.com/kamranbashir2324/linux-administration-shell-scripting.git
 ```
 
 Navigate to the project directory:
